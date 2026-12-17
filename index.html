@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Валерий Хапов — продюсер запусков</title>
+<meta name="claude:search" content="Личный сайт продюсера Валерия Хапова: делает из экспертов и предпринимателей людей с большими деньгами через Reels, личный бренд и онлайн-запуски. Счётчик выручки запуска клиента, кейсы Курчанова, онлайн-школы, ветклиник, автобизнеса и блогов с нуля, фотографии автора, запись на консультацию в Telegram. Чёрный, тёмно-зелёный и золотой дизайн.">
+<meta property="og:title" content="Валерий Хапов — продюсер запусков">
+<meta property="og:description" content="Делаю из экспертов людей с большими деньгами. Reels, личный бренд, продукт и запуски под ключ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--black:#000;--coal:#0d0f0e;--green:#0c2b20;--gold:#cfa955;--gold2:#e9cf8f;--bone:#ece8df;--smoke:#8e928d;--line:rgba(236,232,223,.14)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--black);color:var(--bone);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;margin:0;line-height:1.02;letter-spacing:-.035em;font-weight:700}
+img{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.gold{color:var(--gold)}
+
+/* grain */
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 30px;border-radius:999px;background:var(--gold);color:#000;font:700 16px/1 Manrope,sans-serif;text-decoration:none;transition:background .2s,transform .2s}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+.btn.ghost{background:transparent;color:var(--bone);box-shadow:inset 0 0 0 1px rgba(236,232,223,.35)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1px var(--bone);background:transparent}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,backdrop-filter .3s}
+header.solid{background:rgba(0,0,0,.72);backdrop-filter:blur(14px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+.logo{font:900 18px/1 Unbounded,sans-serif;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:30px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:#bdbdb6;transition:color .2s}nav a:hover{color:#fff}
+header .btn{min-height:44px;padding:0 20px;font-size:14px}
+@media(max-width:880px){nav{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);background:var(--black);overflow:hidden}
+.hero .ph{position:relative;grid-column:2;grid-row:1}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;animation:kb 14s ease-out both}
+.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.35) 30%,rgba(0,0,0,0) 60%),linear-gradient(0deg,#000 0%,rgba(0,0,0,0) 35%)}
+@keyframes kb{from{transform:scale(1.14)}to{transform:scale(1)}}
+.hero .txt{grid-column:1/-1;grid-row:1;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;width:100%;padding:120px clamp(18px,4vw,48px) clamp(36px,5vw,64px)}
+.who{display:flex;align-items:center;gap:12px;font-size:15px;color:#c6c3ba;margin-bottom:28px}
+.who i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px rgba(207,169,85,.18)}
+.hero h1{font-size:clamp(34px,5vw,80px);font-weight:900}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:block;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+.money{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:end;gap:12px 40px;margin-top:clamp(36px,5vw,64px);padding-top:28px;border-top:1px solid var(--line)}
+.money b{font:900 clamp(44px,8.4vw,132px)/.9 Unbounded,sans-serif;letter-spacing:-.05em;color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+.money .side{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:22px 30px;padding-bottom:6px}
+.money p{color:#c6c3ba;max-width:20em;font-size:16px;line-height:1.45}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:980px){
+ .hero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;min-height:0}
+ .hero .ph{grid-column:1;grid-row:1;height:78svh}
+ .hero .ph:after{background:linear-gradient(0deg,#000 2%,rgba(0,0,0,.2) 45%,rgba(0,0,0,.45) 100%)}
+ .hero .txt{grid-column:1;grid-row:1;padding-top:50svh}
+ .money{grid-template-columns:minmax(0,1fr)}
+}
+
+/* ticker */
+.ticker{background:var(--gold);color:#000;overflow:hidden;white-space:nowrap;border-block:1px solid #000}
+.ticker .row{display:inline-flex;animation:tick 42s linear infinite;padding:18px 0}
+.ticker span{font:700 clamp(16px,1.6vw,21px)/1 Unbounded,sans-serif;letter-spacing:-.02em;padding:0 28px;display:inline-flex;align-items:center;gap:28px}
+.ticker span:after{content:"";width:9px;height:9px;background:#000;transform:rotate(45deg)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+section{padding:clamp(90px,11vw,170px) 0;position:relative}
+.kicker{font-size:15px;color:var(--smoke);margin-bottom:22px}
+h2.big{font-size:clamp(36px,5.4vw,84px);max-width:13em;text-wrap:balance}
+
+/* manifesto */
+.mani p.say{font:700 clamp(28px,4.1vw,62px)/1.16 Unbounded,sans-serif;letter-spacing:-.035em;max-width:17em}
+.say .w{color:rgba(236,232,223,.16);transition:color .35s}
+.say .w.on{color:var(--bone)}
+.say .w.g.on{color:var(--gold)}
+
+/* system */
+.sys{background:var(--coal)}
+.sys .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(48px,6vw,80px)}
+.sys .top p{color:var(--smoke);max-width:26em}
+.chain{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));counter-reset:c}
+.chain li{counter-increment:c;padding:0 22px 0 0;position:relative}
+.chain li:before{content:"0" counter(c);display:block;font:700 15px/1 Unbounded,sans-serif;color:var(--gold);padding-bottom:22px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.chain li:not(:last-child):after{content:"";position:absolute;top:31px;right:10px;width:9px;height:9px;border-top:1px solid var(--gold);border-right:1px solid var(--gold);transform:translateY(-50%) rotate(45deg)}
+.chain b{display:block;font:700 clamp(18px,1.6vw,22px)/1.15 Unbounded,sans-serif;letter-spacing:-.03em;margin-bottom:12px}
+.chain span{color:var(--smoke);font-size:16px;line-height:1.5;display:block}
+@media(max-width:980px){.chain{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 0}}
+@media(max-width:560px){.chain{grid-template-columns:minmax(0,1fr)}.chain li:after{display:none}}
+
+/* stacked cases */
+.cases-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(40px,5vw,70px)}
+.cases-head p{color:var(--smoke);max-width:24em}
+.stack{display:grid;gap:clamp(20px,3vw,32px)}
+.card{position:sticky;top:calc(84px + var(--i) * 14px);min-height:min(78vh,720px);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);box-shadow:0 -24px 60px rgba(0,0,0,.6);border:1px solid var(--line)}
+.card .in{padding:clamp(28px,4.4vw,64px);display:flex;flex-direction:column}
+.card .tag{display:inline-flex;align-self:flex-start;font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;border:1px solid currentColor;opacity:.8;margin-bottom:28px}
+.card h3{font-size:clamp(28px,3.4vw,50px);max-width:11em;text-wrap:balance}
+.card .d{margin-top:20px;max-width:30em;font-size:17px;opacity:.82}
+.card .figs{display:flex;flex-wrap:wrap;gap:18px 48px;margin-top:auto;padding-top:40px}
+.card .figs b{display:block;font:900 clamp(40px,4.6vw,76px)/.9 Unbounded,sans-serif;letter-spacing:-.055em}
+.card .figs span{display:block;margin-top:10px;font-size:15px;opacity:.75}
+.card .pic{position:relative;overflow:hidden}
+.card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .lnk{margin-top:22px;display:flex;flex-wrap:wrap;gap:22px;font-weight:700}
+.c1{--i:0;background:var(--green)}
+.c1 .figs b{color:var(--gold)}
+.c2{--i:1;background:#14110b}
+.c2 .figs b{color:var(--gold)}
+.c3{--i:2;background:var(--gold);color:#000;border-color:transparent}
+.c4{--i:3;background:var(--bone);color:#000;border-color:transparent}
+.c4 .figs b{color:var(--green)}
+.giant{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;overflow:hidden}
+.giant small{font-size:16px;font-weight:500;opacity:.75}
+.giant em{font:900 clamp(80px,12vw,200px)/.8 Unbounded,sans-serif;font-style:normal;letter-spacing:-.07em}
+.c1 .giant{background:radial-gradient(120% 90% at 70% 30%,#16402f,#071a13)}
+.c1 .giant em{color:transparent;-webkit-text-stroke:2px var(--gold)}
+.c3 .giant{background:#000;color:var(--gold)}
+.c4 .giant{background:var(--green);color:var(--bone)}
+.growbar{display:flex;align-items:flex-end;gap:14px;height:110px;margin-top:22px}
+.growbar i{width:70px;border-radius:6px 6px 0 0;background:rgba(236,232,223,.2)}
+.growbar i+i{background:var(--gold)}
+@media(max-width:900px){
+ .card{grid-template-columns:minmax(0,1fr);position:relative;top:auto;min-height:0}
+ .card .pic,.card .giant{min-height:360px;order:-1}
+ .giant em{font-size:clamp(80px,26vw,170px)}
+}
+
+/* index list of blogs */
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.85fr) minmax(0,.85fr) minmax(0,1.6fr);gap:24px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);text-decoration:none;position:relative;transition:padding .35s}
+.row:before{content:"";position:absolute;inset:0 -24px;background:var(--gold);transform:scaleY(0);transform-origin:bottom;transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:-1;border-radius:4px}
+.row:hover{color:#000;padding-inline:20px}
+.row:hover:before{transform:scaleY(1)}
+.row:hover .s{color:#000}
+.list{position:relative;z-index:0}
+.row h3{font-size:clamp(17px,1.6vw,24px);overflow-wrap:anywhere}
+.row .n{font:900 clamp(30px,3.4vw,52px)/1 Unbounded,sans-serif;letter-spacing:-.05em;color:var(--gold)}
+.row:hover .n{color:#000}
+.row .s{color:var(--smoke);font-size:16px;line-height:1.45}
+@media(max-width:860px){.row{grid-template-columns:minmax(0,1fr) auto;gap:8px 20px}.row .s{grid-column:1/-1}.row .nich{display:none}}
+
+/* about */
+.about{background:var(--coal)}
+.about .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.about .txt{position:sticky;top:110px}
+.about .txt p{color:#bdbab1;margin-top:24px;max-width:30em;font-size:18px}
+.about .txt p strong{color:var(--bone);font-weight:700}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);margin-top:40px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.facts div{background:var(--coal);padding:22px}
+.facts b{display:block;font:900 clamp(28px,3vw,40px)/1 Unbounded,sans-serif;letter-spacing:-.05em;color:var(--gold)}
+.facts span{display:block;margin-top:8px;color:var(--smoke);font-size:14px;line-height:1.4}
+.ig{display:inline-flex;align-items:center;gap:12px;margin-top:32px;font-weight:700;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:4px}
+.ig svg{width:20px;height:20px}
+.mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mosaic figure{margin:0;border-radius:18px;overflow:hidden;position:relative}
+.mosaic figure:nth-child(even){transform:translateY(70px)}
+.mosaic img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.mosaic figure:hover img{transform:scale(1.05)}
+.mosaic figure.wide{grid-column:1/-1;transform:none}
+.mosaic figure.wide img{aspect-ratio:16/10}
+.mosaic figcaption{position:absolute;left:14px;bottom:14px;font-size:13px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.55);backdrop-filter:blur(8px)}
+@media(max-width:900px){.about .grid{grid-template-columns:minmax(0,1fr)}.about .txt{position:static}.mosaic figure:nth-child(even){transform:none}}
+
+/* reveal */
+.rv{clip-path:inset(18% 0 0 0);opacity:0;transform:translateY(40px);transition:clip-path 1.1s cubic-bezier(.2,.8,.2,1),opacity .9s,transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{clip-path:inset(0);opacity:1;transform:none}
+.mosaic figure.rv:nth-child(even).in{transform:translateY(70px)}
+@media(max-width:900px){.mosaic figure.rv:nth-child(even).in{transform:none}}
+
+/* final */
+.final{padding:0;min-height:100svh;display:grid;position:relative;overflow:hidden}
+.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.final:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,#000 8%,rgba(0,0,0,.55) 50%,rgba(0,0,0,.35))}
+.final .wrap{position:relative;z-index:2;align-self:end;padding-block:clamp(80px,10vw,140px);width:100%}
+.final h2{font-size:clamp(46px,9vw,150px);font-weight:900;letter-spacing:-.06em;max-width:8em}
+.final p{color:#d2cfc6;margin:28px 0 38px;max-width:30em;font-size:19px}
+footer{border-top:1px solid var(--line);color:var(--smoke);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:26px}
+
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{animation:none!important;transition:none!important}
+ .rv{clip-path:none;opacity:1;transform:none}
+ .say .w{color:var(--bone)}.say .w.g{color:var(--gold)}
+}
+</style>
+</head>
+<body>
+
+<header id="hd"><div class="wrap">
+  <a class="logo" href="#top">ХАПОВ<span>.</span></a>
+  <nav><a href="#system">Система</a><a href="#cases">Кейсы</a><a href="#blogs">Блоги</a><a href="#about">Обо мне</a></nav>
+  <a class="btn" href="https://t.me/Velkhapov">Консультация</a>
+</div></header>
+
+<div class="hero" id="top">
+  <div class="ph"><img src="img/porsche.jpg" alt="Валерий Хапов у белого Porsche 911" fetchpriority="high"></div>
+  <div class="txt wrap">
+    <p class="who"><i></i>Валерий Хапов, продюсер запусков</p>
+    <h1><span class="ln"><span>Делаю из</span></span><span class="ln"><span>экспертов людей</span></span><span class="ln"><span>с большими <span class="gold">деньгами</span></span></span></h1>
+    <div class="money">
+      <b id="cnt" data-to="2000000">2 000 000 ₽</b>
+      <div class="side">
+        <p>сделала Окси за один запуск, начав с блога на 8 тысяч подписчиков. Reels, личный бренд, продукт и продажи под ключ.</p>
+        <div class="cta">
+          <a class="btn" href="https://t.me/Velkhapov">Записаться на консультацию <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="ticker" aria-label="Результаты клиентов">
+  <div class="row" id="tk">
+    <span>Курчанов +5 млн подписчиков</span><span>Окси 2 млн ₽ на запуске</span><span>774K просмотров на моём Reels</span><span>ветклиники 180K просмотров</span><span>@udalizaa 636K с нуля</span><span>Книга рекордов Гиннесса</span><span>33 врача в работе</span><span>перекуп ×2 аудитория</span>
+  </div>
+</div>
+
+<section class="mani"><div class="wrap">
+  <p class="kicker">Почему со мной зарабатывают</p>
+  <p class="say" id="say">Просмотры сами по себе ничего не стоят. Я строю систему, где каждый Reels приводит людей, люди покупают продукт, а запуск приносит |деньги каждый месяц.</p>
+</div></section>
+
+<section class="sys" id="system"><div class="wrap">
+  <div class="top">
+    <h2 class="big">Все инструменты, чтобы блог стал бизнесом</h2>
+    <p>Одна связка от первого ролика до выручки. Каждый шаг работает на деньги, а не на лайки.</p>
+  </div>
+  <ol class="chain">
+    <li><b>Консультация</b><span>Разбираем блог и бизнес. У многих заявки появляются уже после неё.</span></li>
+    <li><b>Личный бренд</b><span>Решаем, кем вас запомнят и за что будут платить.</span></li>
+    <li><b>Reels</b><span>Форматы и сценарии, которые залетают в Instagram, TikTok и YouTube.</span></li>
+    <li><b>Продукт и боты</b><span>Курс или услуга с высоким чеком, Telegram-боты и прогрев.</span></li>
+    <li><b>Запуск</b><span>Продаём аудитории и повторяем каждый месяц.</span></li>
+  </ol>
+</div></section>
+
+<section id="cases"><div class="wrap">
+  <div class="cases-head">
+    <h2 class="big">Кейсы, где посчитаны деньги</h2>
+    <p>Листайте: каждая история ложится поверх предыдущей.</p>
+  </div>
+  <div class="stack">
+
+    <article class="card c1">
+      <div class="in">
+        <span class="tag">Флагман, TikTok, Instagram, YouTube</span>
+        <h3>Евгений Курчанов: блог стал онлайн-школой</h3>
+        <p class="d">Зашли, когда в TikTok было около 700 тысяч подписчиков. Выстроили личный бренд через короткие видео и запустили онлайн-школу английского. Его узнают до сих пор, старые ролики продолжают собирать просмотры.</p>
+        <div class="figs"><div><b>4 млн ₽</b><span>каждый запуск курса</span></div><div><b>1 млн+</b><span>подписчиков на YouTube</span></div></div>
+        <div class="lnk"><a href="https://instagram.com/kurchanov_evgeny">Instagram</a><a href="https://tiktok.com/@kurchanov_evgeny">TikTok</a></div>
+      </div>
+      <div class="giant"><em>+5M</em><small>подписчиков за год</small></div>
+    </article>
+
+    <article class="card c2">
+      <div class="in">
+        <span class="tag">Онлайн-школа, 2026</span>
+        <h3>Окси: от 8 тысяч подписчиков до своей школы</h3>
+        <p class="d">Упаковали её экспертизу в мобильной съёмке в обучение. Теперь Окси каждый месяц набирает новый поток девушек, и мы зарабатываем на этом вместе.</p>
+        <div class="figs"><div><b>2 млн ₽+</b><span>на запуске</span></div><div><b>8K</b><span>подписчиков на старте</span></div></div>
+        <div class="lnk"><a href="https://instagram.com/oksifilm">@oksifilm</a></div>
+      </div>
+      <div class="pic"><img src="img/oksi.jpg" alt="Окси, автор школы мобильной съёмки" loading="lazy"></div>
+    </article>
+
+    <article class="card c3">
+      <div class="in">
+        <span class="tag">Сеть ветеринарных клиник, 2026</span>
+        <h3>Одна консультация закрыла найм и дала заявки</h3>
+        <p class="d">Сразу после разбора клиника нашла всех нужных сотрудников. Первый Reels по новой схеме разлетелся и привёл поток клиентов.</p>
+        <div class="figs"><div><b>180K</b><span>просмотров у Reels</span></div><div><b>100%</b><span>вакансий закрыто</span></div></div>
+      </div>
+      <div class="giant"><em>1</em><small>консультация</small></div>
+    </article>
+
+    <article class="card c4">
+      <div class="in">
+        <span class="tag">Автобизнес, 2026</span>
+        <h3>Из перекупа в свой автосалон</h3>
+        <p class="d">После консультации выстроили контент под продажи машин. Аудитория выросла вдвое, и сейчас он открывает собственный офис продаж автомобилей.</p>
+        <div class="figs"><div><b>12K</b><span>подписчиков в Instagram</span></div><div><b>свой</b><span>офис продаж авто</span></div></div>
+      </div>
+      <div class="giant"><em>×2</em><small>аудитория</small></div>
+    </article>
+
+  </div>
+</div></section>
+
+<section id="blogs" style="padding-top:clamp(40px,5vw,80px)"><div class="wrap">
+  <div class="cases-head">
+    <h2 class="big">Блоги, которые выросли с нуля</h2>
+    <p>Тату, спорт, e-commerce, сервис и общепит. Рост в каждом случае превратился в чек, спонсоров или продажи.</p>
+  </div>
+  <div class="list" id="list"></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap grid">
+  <div class="txt">
+    <p class="kicker">Кто я</p>
+    <h2 class="big">Сначала проверяю на себе</h2>
+    <p><strong>Валерий Хапов, в контенте с 2018 года.</strong> С 2019-го работал с Евгением Курчановым, вывел тату-мастера в Книгу рекордов Гиннесса, сейчас веду 33 врачей.</p>
+    <p>Мой Instagram с галочкой, а мои Reels набирают сотни тысяч просмотров. Всё, что предлагаю клиентам, сначала работает у меня.</p>
+    <div class="facts">
+      <div><b>774K</b><span>просмотров у лучшего Reels</span></div>
+      <div><b>с 2018</b><span>в контенте и продюсировании</span></div>
+      <div><b>10 млн</b><span>аудитории у клиентов</span></div>
+      <div><b>33</b><span>врача в работе сейчас</span></div>
+    </div>
+    <a class="ig" href="https://instagram.com/khapovvel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Instagram @khapovvel</a>
+  </div>
+  <div class="mosaic">
+    <figure class="rv"><img src="img/portrait.jpg" alt="Валерий Хапов на фоне холмов" loading="lazy"></figure>
+    <figure class="rv"><img src="img/night.jpg" alt="Валерий Хапов вечером у автомобиля" loading="lazy"></figure>
+    <figure class="rv"><img src="img/road.jpg" alt="Валерий Хапов на горной дороге" loading="lazy"></figure>
+    <figure class="rv"><img src="img/hills.jpg" alt="Валерий Хапов в горах" loading="lazy"></figure>
+    <figure class="rv wide"><img src="img/oksi-lesson.jpg" alt="Занятие в школе мобильной съёмки Окси" loading="lazy"><figcaption>Поток школы Окси</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="final" id="go">
+  <img src="img/balcony.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <h2>Следующий кейс <span class="gold">ваш</span></h2>
+    <p>Напишите в Telegram. На консультации разберём ваш блог и бизнес и посчитаем, сколько может принести запуск.</p>
+    <div class="cta"><a class="btn" href="https://t.me/Velkhapov">Написать в Telegram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="https://instagram.com/khapovvel">Instagram</a></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Валерий Хапов, продюсер</span><span>Telegram @Velkhapov, Instagram @khapovvel</span></div></footer>
+
+<script>
+{
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// header
+const hd=document.getElementById('hd');
+const onS=()=>hd.classList.toggle('solid',scrollY>40);onS();addEventListener('scroll',onS,{passive:true});
+
+// counter
+const c=document.getElementById('cnt'),to=+c.dataset.to,fmt=n=>n.toLocaleString('ru-RU').replace(/ /g,' ')+' ₽';
+if(!rm){const t0=performance.now()+350,d=2200;c.textContent=fmt(0);
+ const f=t=>{const p=Math.min(1,Math.max(0,(t-t0)/d)),e=1-Math.pow(1-p,4);c.textContent=fmt(Math.round(to*e/1000)*1000);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f);}
+
+// ticker duplicate
+const tk=document.getElementById('tk');tk.innerHTML+=tk.innerHTML;
+
+// manifesto words
+const say=document.getElementById('say');
+const [a,b]=say.textContent.split('|');
+say.innerHTML=a.split(' ').filter(Boolean).map(w=>`<span class="w">${w}</span>`).join(' ')+' '+b.split(' ').map(w=>`<span class="w g">${w}</span>`).join(' ');
+const ws=[...say.querySelectorAll('.w')];
+const paint=()=>{const r=say.getBoundingClientRect(),vh=innerHeight;
+ const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));const k=Math.round(p*ws.length);
+ ws.forEach((w,i)=>w.classList.toggle('on',i<k))};
+if(!rm){paint();addEventListener('scroll',paint,{passive:true})}
+
+// blogs list
+const cases=[
+ ['@udalizaa','Тату, TikTok','636.6K','25 млн лайков с полного нуля. Аппарат за 5 млн ₽ на льготных условиях, запись на месяц вперёд, доход ×3','https://tiktok.com/@udalizaa'],
+ ['@blind_cat_tattoo','Тату, TikTok','263.9K','8.2 млн лайков с нуля, мастер попал в Книгу рекордов Гиннесса, чек заметно вырос','https://tiktok.com/@blind_cat_tattoo'],
+ ['@parfumdevie.shop','E-commerce, Instagram','3 млн','просмотров с нуля, контент под продажи и сильный визуал бренда','https://instagram.com/parfumdevie.shop'],
+ ['@chevakatabasket','Спорт, TikTok','50K','подписчиков с нуля, динамичный контент привёл спонсоров','https://tiktok.com/@chevakatabasket'],
+ ['@wrapnadzor','Детейлинг, Instagram','10K','подписчиков с нуля, амбассадорство бренда и офлайн-обучения от 320 000 ₽','https://instagram.com/wrapnadzor'],
+ ['5 заведений','Общепит, TikTok','с нуля','romantic_kz, salam.bro_, halalslice, zhekas.doner, anatili_official: вирусные форматы и поток гостей','https://tiktok.com/@romantic_kz']
+];
+document.getElementById('list').innerHTML=cases.map(c=>`<a class="row" href="${c[4]}"><h3>${c[0]}</h3><span class="s nich">${c[1]}</span><span class="n">${c[2]}</span><span class="s">${c[3]}</span></a>`).join('');
+
+// reveal
+if(!rm&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.rv').forEach(el=>io.observe(el))}
+else document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
+}
+</script>
+</body>
+</html>
