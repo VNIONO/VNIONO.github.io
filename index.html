@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Валерий Хапов — продюсер запусков</title>
-<meta name="claude:search" content="Личный сайт продюсера Валерия Хапова: делает из экспертов и предпринимателей людей с большими деньгами через Reels, личный бренд и онлайн-запуски. Счётчик выручки запуска клиента, кейсы Курчанова, онлайн-школы, ветклиник, автобизнеса и блогов с нуля, фотографии автора, запись на консультацию в Telegram. Чёрный, тёмно-зелёный и золотой дизайн.">
+<meta name="claude:search" content="Личный сайт продюсера Валерия Хапова: делает из экспертов и предпринимателей людей с большими деньгами через Reels, личный бренд и онлайн-запуски. Консультация 60 минут за 15 000 рублей, кейсы Курчанова, онлайн-школы, ветклиник, автобизнеса и блогов с нуля, фотографии автора, запись на консультацию в Telegram. Чёрный, тёмно-зелёный и золотой дизайн.">
 <meta property="og:title" content="Валерий Хапов — продюсер запусков">
 <meta property="og:description" content="Делаю из экспертов людей с большими деньгами. Reels, личный бренд, продукт и запуски под ключ.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,10 +58,9 @@ header .btn{min-height:44px;padding:0 20px;font-size:14px}
 .hero h1 .ln>span{display:block;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
 .hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
 @keyframes up{from{transform:translateY(105%)}to{transform:none}}
-.money{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:end;gap:12px 40px;margin-top:clamp(36px,5vw,64px);padding-top:28px;border-top:1px solid var(--line)}
-.money b{font:900 clamp(44px,8.4vw,132px)/.9 Unbounded,sans-serif;letter-spacing:-.05em;color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
-.money .side{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:22px 30px;padding-bottom:6px}
-.money p{color:#c6c3ba;max-width:20em;font-size:16px;line-height:1.45}
+.money{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px 48px;margin-top:clamp(32px,4vw,56px);padding-top:28px;border-top:1px solid var(--line)}
+.offer h2{font-size:clamp(22px,2.4vw,36px);letter-spacing:-.03em}
+.offer p{color:#c6c3ba;max-width:34em;font-size:17px;line-height:1.5;margin-top:14px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:980px){
  .hero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;min-height:0}
@@ -213,12 +212,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
     <p class="who"><i></i>Валерий Хапов, продюсер запусков</p>
     <h1><span class="ln"><span>Делаю из</span></span><span class="ln"><span>экспертов людей</span></span><span class="ln"><span>с большими <span class="gold">деньгами</span></span></span></h1>
     <div class="money">
-      <b id="cnt" data-to="2000000">2 000 000 ₽</b>
-      <div class="side">
-        <p>сделала Окси за один запуск, начав с блога на 8 тысяч подписчиков. Reels, личный бренд, продукт и продажи под ключ.</p>
-        <div class="cta">
-          <a class="btn" href="https://t.me/Velkhapov">Записаться на консультацию <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
+      <div class="offer">
+        <h2>Консультация <span class="gold">60 минут</span> за 15 000 ₽</h2>
+        <p>Разбираем ваш блог и бизнес и уходим с готовым планом: что снимать, что продавать и как превратить подписчиков в клиентов. Многие получают первые заявки уже после этой встречи.</p>
+      </div>
+      <div class="cta">
+        <a class="btn" href="https://t.me/Velkhapov">Записаться на консультацию <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </div>
@@ -328,7 +327,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
     <figure class="rv"><img src="img/night.jpg" alt="Валерий Хапов вечером у автомобиля" loading="lazy"></figure>
     <figure class="rv"><img src="img/road.jpg" alt="Валерий Хапов на горной дороге" loading="lazy"></figure>
     <figure class="rv"><img src="img/hills.jpg" alt="Валерий Хапов в горах" loading="lazy"></figure>
-    <figure class="rv wide"><img src="img/oksi-lesson.jpg" alt="Занятие в школе мобильной съёмки Окси" loading="lazy"><figcaption>Поток школы Окси</figcaption></figure>
   </div>
 </div></section>
 
@@ -349,11 +347,6 @@ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // header
 const hd=document.getElementById('hd');
 const onS=()=>hd.classList.toggle('solid',scrollY>40);onS();addEventListener('scroll',onS,{passive:true});
-
-// counter
-const c=document.getElementById('cnt'),to=+c.dataset.to,fmt=n=>n.toLocaleString('ru-RU').replace(/ /g,' ')+' ₽';
-if(!rm){const t0=performance.now()+350,d=2200;c.textContent=fmt(0);
- const f=t=>{const p=Math.min(1,Math.max(0,(t-t0)/d)),e=1-Math.pow(1-p,4);c.textContent=fmt(Math.round(to*e/1000)*1000);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f);}
 
 // ticker duplicate
 const tk=document.getElementById('tk');tk.innerHTML+=tk.innerHTML;
